@@ -1,0 +1,30 @@
+{
+  "id": "openclaw-companion",
+  "name": "小咪生活",
+  "version": "2.18.0",
+  "description": "持续生活、Self State、主动联系与今日时间线。",
+  "main": "./dist/src/index.js",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "workspaceConfigDir": { "type": "string" },
+      "runtimeDir": { "type": "string" }
+    }
+  },
+  "contracts": {
+    "tools": [
+      "companion_activity",
+      "companion_experience",
+      "companion_rollover"
+    ]
+  },
+  "toolMetadata": {
+    "companion_activity": { "optional": false },
+    "companion_experience": { "optional": false },
+    "companion_rollover": { "optional": false }
+  }
+}

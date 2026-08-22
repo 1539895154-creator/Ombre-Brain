@@ -1,0 +1,16 @@
+{
+  "timezone": "Asia/Shanghai",
+  "initialEnergy": 60,
+  "initialLonging": 30,
+  "nightStartHour": 1,
+  "nightEndHour": 7,
+  "normalContactCooldownMinutes": 0,
+  "maxLongingContactCooldownMinutes": 60,
+  "maxSearchesPerDay": 6,
+  "maxClawPostPerDay": 1,
+  "clawPostAllowlist": [
+    "xiaoyi"
+  ],
+  "clawPostRecipientCooldownHours": 24,
+  "pauseOrdinaryContacts": false
+}
